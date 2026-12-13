@@ -3,7 +3,7 @@
   "private": true,
   "packageManager": "pnpm@10.29.1",
   "devDependencies": {
-    "concurrently": "9.2.1"
+    "concurrently": "9.2.5"
   },
   "workspaces": [
     "packages/ui-dashboard",
